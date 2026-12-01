@@ -1,0 +1,13 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/_global-error/page": "/_global-error",
+  "/page": "/",
+  "/departments/[slug]/page": "/departments/[slug]",
+  "/about/page": "/about",
+  "/doctors/[slug]/page": "/doctors/[slug]",
+  "/departments/page": "/departments",
+  "/contact/page": "/contact",
+  "/doctors/page": "/doctors",
+  "/gallery/page": "/gallery",
+  "/facilities/page": "/facilities"
+}

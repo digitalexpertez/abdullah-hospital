@@ -1,0 +1,39 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/doctors/layout,_N_T_/doctors/[slug]/layout,_N_T_/doctors/[slug]/page,_N_T_/doctors/dr-harendra"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/doctors/$d$slug/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/8456e0169b02577adec02da2853643c3da6b55adcd41031051e2b0a0a0616e6c/$/doctors/dr-harendra",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/doctors/[slug]/page"
+    },
+    "isFallback": false
+  }
+}
